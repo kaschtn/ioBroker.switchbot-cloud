@@ -23,7 +23,7 @@
     "node": ">=20"
   },
   "dependencies": {
-    "@iobroker/adapter-core": "^3.4.3",
+    "@iobroker/adapter-core": "^3.5.0",
     "uuid": "^14.0.3"
   },
   "devDependencies": {
